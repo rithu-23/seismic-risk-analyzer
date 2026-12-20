@@ -2,7 +2,7 @@
 seismic - Earthquake Catalog & Seismic Risk Analyzer package.
 
 Course:  AAI/CPE/EE 551 - Course Project
-Author:  Rithu (rithu-23)
+Author:  Rethick Arun (rarun@stevens.edu, GitHub: rithu-23)
 Python:  3.12+
 
 This package groups every supporting module used by ``main.ipynb``:

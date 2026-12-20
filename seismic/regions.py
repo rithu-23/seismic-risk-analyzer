@@ -2,7 +2,7 @@
 regions.py - Named seismic zones used for the regional risk comparison.
 
 Course:  AAI/CPE/EE 551 - Course Project
-Author:  Rithu (rithu-23)
+Author:  Rethick Arun (rarun@stevens.edu, GitHub: rithu-23)
 
 Each zone is an immutable ``(lat_min, lat_max, lon_min, lon_max)`` tuple in
 degrees. The boxes are deliberately simple rectangles drawn around well-known

@@ -2,7 +2,7 @@
 catalog.py - Collections of earthquakes.
 
 Course:  AAI/CPE/EE 551 - Course Project
-Author:  Rithu (rithu-23)
+Author:  Rethick Arun (rarun@stevens.edu, GitHub: rithu-23)
 
 Class relationships
 -------------------

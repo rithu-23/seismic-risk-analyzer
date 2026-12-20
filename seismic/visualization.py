@@ -2,7 +2,7 @@
 visualization.py - matplotlib charts for the seismic analysis.
 
 Course:  AAI/CPE/EE 551 - Course Project
-Author:  Rithu (rithu-23)
+Author:  Rethick Arun (rarun@stevens.edu, GitHub: rithu-23)
 
 Every function returns the matplotlib ``Figure`` so the notebook can display
 it and, optionally, save it to the ``output/`` folder.

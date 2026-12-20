@@ -2,7 +2,7 @@
 monitor.py - Queue-based detection of earthquake swarms / aftershock sequences.
 
 Course:  AAI/CPE/EE 551 - Course Project
-Author:  Rithu (rithu-23)
+Author:  Rethick Arun (rarun@stevens.edu, GitHub: rithu-23)
 
 A ``SwarmMonitor`` replays events in time order (as a live feed would deliver
 them).  It keeps a sliding time window of recent events in a FIFO queue

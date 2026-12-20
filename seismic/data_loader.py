@@ -2,7 +2,7 @@
 data_loader.py - Reading USGS earthquake CSV files and writing results.
 
 Course:  AAI/CPE/EE 551 - Course Project
-Author:  Rithu (rithu-23)
+Author:  Rethick Arun (rarun@stevens.edu, GitHub: rithu-23)
 
 Data source: USGS Earthquake Hazards Program, FDSN Event Web Service
 (https://earthquake.usgs.gov/fdsnws/event/1/). USGS data is in the U.S.

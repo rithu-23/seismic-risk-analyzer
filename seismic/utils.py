@@ -3,7 +3,7 @@ utils.py - Small reusable helpers: a timing decorator, filter closures and
 a recursive binary search.
 
 Course:  AAI/CPE/EE 551 - Course Project
-Author:  Rithu (rithu-23)
+Author:  Rethick Arun (rarun@stevens.edu, GitHub: rithu-23)
 """
 
 import functools

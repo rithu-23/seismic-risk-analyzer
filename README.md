@@ -246,9 +246,9 @@ are educational estimates, not official hazard assessments.
 
 | Name | Email | Stevens ID |
 |------|-------|------------|
-| Rithu *(replace with full name)* | *(your Stevens email)* | *(your Stevens ID)* |
+| Rethick Arun | rarun@stevens.edu | *(add your Stevens ID)* |
 
-This is an individual project, so Rithu completed all of it: problem selection, data collection, class
+This is an individual project, so Rethick Arun completed all of it: problem selection, data collection, class
 design, analysis modules, the notebook, tests, documentation and the video.
 
 ## 8. Project Video

@@ -2,7 +2,7 @@
 test_seismic.py - Pytest suite for the seismic package.
 
 Course:  AAI/CPE/EE 551 - Course Project
-Author:  Rithu (rithu-23)
+Author:  Rethick Arun (rarun@stevens.edu, GitHub: rithu-23)
 
 Run from the project root with:  python -m pytest -v
 """

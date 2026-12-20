@@ -2,7 +2,7 @@
 earthquake.py - The ``Earthquake`` value class.
 
 Course:  AAI/CPE/EE 551 - Course Project
-Author:  Rithu (rithu-23)
+Author:  Rethick Arun (rarun@stevens.edu, GitHub: rithu-23)
 
 An ``Earthquake`` stores one event from the USGS catalog (time, location,
 depth, magnitude and a human-readable place).  The constructor validates
