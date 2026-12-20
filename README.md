@@ -50,7 +50,7 @@ specialised seismology software.
 ## 2. Project file / module structure
 
 ```
-Rithu/
+seismic-risk-analyzer/
 ├── main.ipynb              # MAIN PROGRAM (Jupyter Notebook) - imports the modules below
 ├── seismic/                # Package of supporting modules (written in VS Code)
 │   ├── __init__.py         # Package header / module list
@@ -111,14 +111,14 @@ py --version
 ### Step 2: Download the project
 Either download the ZIP (green **Code** button → **Download ZIP**, then unzip it), or clone the repository:
 ```bash
-git clone https://github.com/rithu-23/Rithu.git
+git clone https://github.com/rithu-23/seismic-risk-analyzer.git
 ```
 
 ### Step 3: Open a terminal in the project folder
 ```bash
-cd Rithu          # the folder that contains main.ipynb and README.md
+cd seismic-risk-analyzer   # the folder that contains main.ipynb and README.md
 ```
-(If you downloaded the ZIP, the folder is called `Rithu-main`, so run `cd Rithu-main`.)
+(If you downloaded the ZIP, the folder is called `seismic-risk-analyzer-main`, so run `cd seismic-risk-analyzer-main`.)
 
 ### Step 4: Create and activate a virtual environment
 ```bash
