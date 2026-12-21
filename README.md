@@ -204,7 +204,7 @@ python -m seismic.analysis
 | 9 | Docstrings, headers, comments | Every module starts with a header docstring (purpose, course, author). Every class and function has a docstring directly below its definition. Comments explain the science and the design decisions. |
 | 10 | `__name__` | Every module in `seismic/` ends with `if __name__ == "__main__":` and a self-demo. The last cell of `main.ipynb` also uses `if __name__ == "__main__":`. |
 
-### Part 2 (we implement 10; at least 4 are required)
+### Part 2 (i implemented 10; at least 4 are required)
 
 | Component | Where |
 |-----------|-------|
@@ -246,7 +246,7 @@ are educational estimates, not official hazard assessments.
 
 | Name | Email | Stevens ID |
 |------|-------|------------|
-| Rethick Arun | rarun@stevens.edu | *(add your Stevens ID)* |
+| Rethick Arun | rarun@stevens.edu | 20035348 |
 
 This is an individual project, so Rethick Arun completed all of it: problem selection, data collection, class
 design, analysis modules, the notebook, tests, documentation and the video.
